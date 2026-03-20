@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/widgetWeekInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="第 -- 周"
+        android:textSize="12sp"
+        android:textColor="#666666" />
+
+    <TextView
+        android:id="@+id/widgetCourseName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="暂无课程"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#33691E"
+        android:layout_marginTop="4dp"/>
+
+    <TextView
+        android:id="@+id/widgetTimeLoc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="时间地点"
+        android:textSize="13sp"
+        android:textColor="#555555"
+        android:layout_marginTop="2dp"/>
+</LinearLayout>
